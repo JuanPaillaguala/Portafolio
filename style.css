@@ -9,6 +9,17 @@
   --fuente: 'Poppins', sans-serif;
 }
 
+/* Scroll suave al navegar por el menú (debe ir en html, no en body) */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -20,7 +31,6 @@ body {
   background-color: var(--fondo);
   color: var(--texto);
   line-height: 1.6;
-  scroll-behavior: smooth;
   overflow-x: hidden;
 }
 
@@ -485,6 +495,8 @@ section#contacto {
   width: 40px;
   height: 40px;
   object-fit: contain;
+  overflow: hidden;   /* si un logo externo no carga, su texto alternativo no desarma la tarjeta */
+  font-size: 0;
   margin-bottom: 10px;
 }
 
