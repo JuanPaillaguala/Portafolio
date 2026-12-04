@@ -242,6 +242,10 @@ document.addEventListener('DOMContentLoaded', function() {
   initEventTracking();
   initJobFunctions();
   
+  // Año actual en el footer
+  const anio = document.getElementById('anio-actual');
+  if (anio) anio.textContent = new Date().getFullYear();
+  
   // Manejar cambios de tamaño de ventana
   window.addEventListener('resize', debounce(handleResize, 250));
   

@@ -50,4 +50,4 @@ Ubicación: Puerto Montt, Chile
 📄 Licencia
 Este proyecto está bajo la Licencia MIT - consulta el archivo LICENSE.md para más detalles.
 
-Desarrollado por Juan Paillaguala Villarroel © 2025
+Desarrollado por Juan Paillaguala Villarroel © 2026
