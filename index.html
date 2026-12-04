@@ -6,7 +6,10 @@
   <title>Juan Paillaguala Villarroel</title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Portafolio de Juan Paillaguala Villarroel, Ingeniero en Información y Control de Gestión y Analista de Datos: dashboards en Power BI y Looker Studio, Python y ciencia de datos." />
+  <meta name="theme-color" content="#50a0a5" />
   <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9TMKHRM04K"></script>
   <script>
@@ -21,12 +24,12 @@
 
   <header  id="Inicio">
     <div class="header-content">
-      <img src="Foto.jpg" alt="Foto" class="perfil">
+      <img src="Foto.jpg" alt="Foto de Juan Paillaguala Villarroel" class="perfil" width="320" height="320">
       <h1>Juan Paillaguala Villarroel</h1>
       <p>Ingeniero en Información y Control de Gestión | Analista de Datos</p>
       <p>📍 Puerto Montt, Chile</p>
-      <p>📧 juanpaillaguala@gmail.com   
-        <a href="https://www.linkedin.com/in/juan-paillaguala-villarroel" target="_blank" class="header-linkedin-link">
+      <p><a href="mailto:juanpaillaguala@gmail.com" class="header-email-link">📧 juanpaillaguala@gmail.com</a>   
+        <a href="https://www.linkedin.com/in/juan-paillaguala-villarroel" target="_blank" rel="noopener" class="header-linkedin-link">
           <svg class="header-linkedin-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
           </svg>
@@ -48,10 +51,10 @@
   <nav id="sticky-nav">
   <div class="nav-container">
     <div class="nav-name">Juan Paillaguala</div>
-    <button class="nav-toggle" aria-label="Abrir menú">
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
       <span class="hamburger"></span>
     </button>
-    <ul>
+    <ul id="nav-menu">
       <li><a href="#Inicio">Inicio</a></li>
       <li><a href="#sobre-mi">Sobre mí</a></li>
       <li><a href="#estudios">Estudios</a></li>
@@ -79,72 +82,40 @@
     <section id="estudios">
       <h2 class="seccion-titulo">🎓 Estudios</h2>
       
-      <!-- Versión Escritorio -->
+      <!-- Timeline (escritorio: horizontal / móvil: vertical) -->
       <div class="timeline-estudios">
         <div class="linea-estudios">
-          <div class="tarjeta tarjeta-bottom" style="left: 10%;">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zCfxZ6-m6w5LEI3KRElEXzfAEVFZs8inGg&s" class="logo-superior">
-            <h4>2010-2014</h4>
-            <p><strong>Técnico en Contabilidad</strong></p>
-            <p>Liceo Politécnico de Castro</p>
+          <div class="tarjeta tarjeta-top" style="left: 85%;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Universidad-autonoma-de-chile.png" class="logo-superior" alt="Logo Universidad Autónoma de Chile" loading="lazy">
+            <h4>2025</h4>
+            <p><strong>Diplomado Python y Data Science</strong></p>
+            <p>Universidad Autónoma de Chile</p>
           </div>
-          <div class="punto-conector" style="left: 10%;"></div>
-          <div class=".punto-conector + .tarjeta" style="left: 10%;"></div>
-
-
-
-          <div class="tarjeta tarjeta-top" style="left: 40%;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Escudo_uaustralchile.png" class="logo-superior">
-            <h4>2015-2020</h4>
-            <p><strong>Ingeniería en Información</strong></p>
-            <p>Universidad Austral de Chile</p>
-          </div>
-          <div class="punto-conector" style="left: 40%;"></div>
+          <div class="punto-conector" style="left: 85%;"></div>
 
           <div class="tarjeta tarjeta-bottom" style="left: 60%;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Isologo_FEN_Universidad_de_Chile.png" class="logo-superior">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Isologo_FEN_Universidad_de_Chile.png" class="logo-superior" alt="Logo Universidad de Chile" loading="lazy">
             <h4>2023</h4>
             <p><strong>Diplomado Data Science</strong></p>
             <p>FCFM Universidad de Chile</p>
           </div>
           <div class="punto-conector" style="left: 60%;"></div>
 
-          <div class="tarjeta tarjeta-top" style="left: 85%;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Universidad-autonoma-de-chile.png" class="logo-superior">
-            <h4>2025</h4>
-            <p><strong>Diplomado Python y Data Science</strong></p>
-            <p>Universidad Autónoma de Chile</p>
-          </div>
-          <div class="punto-conector" style="left: 85%;"></div>
-        </div>
-      </div>
-      <!-- Versión Móvil -->
-      <div class="mobile-carousel">
-        <div class="carousel-inner estudios-carousel">
-          <div class="carousel-item">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zCfxZ6-m6w5LEI3KRElEXzfAEVFZs8inGg&s" class="logo-superior">
-            <h4>2010-2014</h4>
-            <p><strong>Técnico en Contabilidad</strong></p>
-            <p>Liceo Politécnico de Castro</p>
-          </div>
-          <div class="carousel-item">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Escudo_uaustralchile.png" class="logo-superior">
+          <div class="tarjeta tarjeta-top" style="left: 40%;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Escudo_uaustralchile.png" class="logo-superior" alt="Logo Universidad Austral de Chile" loading="lazy">
             <h4>2015-2020</h4>
             <p><strong>Ingeniería en Información</strong></p>
             <p>Universidad Austral de Chile</p>
           </div>
-          <div class="carousel-item">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Isologo_FEN_Universidad_de_Chile.png" class="logo-superior">
-            <h4>2023</h4>
-            <p><strong>Diplomado Data Science</strong></p>
-            <p>FCFM Universidad de Chile</p>
+          <div class="punto-conector" style="left: 40%;"></div>
+
+          <div class="tarjeta tarjeta-bottom" style="left: 10%;">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zCfxZ6-m6w5LEI3KRElEXzfAEVFZs8inGg&s" class="logo-superior" alt="Logo Liceo Politécnico de Castro" loading="lazy">
+            <h4>2010-2014</h4>
+            <p><strong>Técnico en Contabilidad</strong></p>
+            <p>Liceo Politécnico de Castro</p>
           </div>
-          <div class="carousel-item">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Universidad-autonoma-de-chile.png" class="logo-superior">
-            <h4>2025</h4>
-            <p><strong>Diplomado Python y Data Science</strong></p>
-            <p>Universidad Autónoma de Chile</p>
-          </div>
+          <div class="punto-conector" style="left: 10%;"></div>
         </div>
       </div>
     </section>
@@ -153,53 +124,13 @@
     <section id="experiencia">
       <h2 class="seccion-titulo">💼 Experiencia Laboral</h2>
 
-      <!-- Versión Escritorio -->
+      <!-- Timeline (escritorio: horizontal / móvil: vertical) -->
       <div class="timeline-laboral">
         <div class="linea-laboral">
-          <!-- Práctica Temprana -->
-          <div class="punto-laboral" style="left: 10%;"></div>
-          <div class="tarjeta tarjeta-bottom" style="left: 10%;">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKA6nOxlEo_1W9l6YiUKi5zhGdxRpN81rkXg&s" class="logo-superior">
-            <h4>2018</h4>
-            <p><strong>Práctica Temprana</strong></p>
-            <p>Torres Garay</p>
-            <button class="btn-funciones" data-job="torres-garay">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="torres-garay" style="display: none;">
-              <ul>
-                <li>Trabajo con sistema contable</li>
-                <li>Pago de leyes sociales</li>
-                <li>Cálculo de remuneraciones</li>
-                <li>Cálculo y pagos de IVA</li>
-                <li>Registros en libros de compraventa</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Analista de Control de Gestión -->
-          <div class="punto-laboral" style="left: 50%;"></div>
-          <div class="tarjeta tarjeta-bottom" style="left: 50%;">
-            <img src="https://prevn.cl/wp-content/uploads/2024/12/logo-MANUKA-2016.jpg" class="logo-superior">
-            <h4>2021-2023</h4>
-            <p><strong>Analista de Control de gestión</strong></p>
-            <p>Manuka</p>
-            <button class="btn-funciones" data-job="manuka">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="manuka" style="display: none;">
-              <ul>
-                <li>Construcción de informes de gestión</li>
-                <li>Apoyo en proceso de presupuestario</li>
-                <li>Seguimiento de presupuestos por área</li>
-              </ul>
-            </div>
-          </div>
           <!-- Encargado Control de Gestión Operacional -->
           <div class="punto-laboral" style="left: 90%;"></div>
           <div class="tarjeta tarjeta-bottom" style="left: 90%;">
-            <img src="https://play-lh.googleusercontent.com/jgeB-FtJQ-XWplb8bwIFxLqi_IWQZCwF0JBTl-WHUFG3Q2OHokPiffk5IWFrUc8rO6xVqz5T6m69owfwNSAFJw" class="logo-superior">
+            <img src="https://play-lh.googleusercontent.com/jgeB-FtJQ-XWplb8bwIFxLqi_IWQZCwF0JBTl-WHUFG3Q2OHokPiffk5IWFrUc8rO6xVqz5T6m69owfwNSAFJw" class="logo-superior" alt="Logo Compas Marine" loading="lazy">
             <h4>2026-Actualidad</h4>
             <p><strong>Encargado Control de Gestión Operacional</strong></p>
             <p>Compas Marine</p>
@@ -209,16 +140,54 @@
             </button>
             <div class="funciones-detalle" id="Compas" style="display: none;">
               <ul>
-                <li>Seguimientos de costos operativos</li>
-                <li>Desarrollo de dahboards en PowerBI</li>
+                <li>Seguimiento de costos operativos</li>
+                <li>Desarrollo de dashboards en Power BI</li>
                 <li>Gestión y análisis de información operativa</li>
+              </ul>
+            </div>
+          </div>
+          <!-- Analista de Datos -->
+          <div class="punto-laboral" style="left: 70%;"></div>
+          <div class="tarjeta tarjeta-top" style="left: 70%;">
+            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQGuUJIpjZ_wYg/company-logo_200_200/company-logo_200_200/0/1714680784596/adl_diagnostic_chile_logo?e=2147483647&v=beta&t=9EQ-0m0WXg8tqAa-Kik-MewIm1CNZiAzTvOiyNh2Amo" class="logo-superior" alt="Logo ADL Diagnostic Chile" loading="lazy">
+            <h4>2023-2026</h4>
+            <p><strong>Analista de Datos</strong></p>
+            <p>ADL Diagnostic Chile</p>
+            <button class="btn-funciones" data-job="adl">
+              <span class="btn-text">Funciones</span>
+              <span class="btn-icon">📋</span>
+            </button>
+            <div class="funciones-detalle" id="adl" style="display: none;">
+              <ul>
+                <li>Automatización y construcción dashboards</li>
+                <li>Generación de informes personalizados</li>
+                <li>Análisis estadísticos y de Machine Learning</li>
+              </ul>
+            </div>
+          </div>
+          <!-- Analista de Control de Gestión -->
+          <div class="punto-laboral" style="left: 50%;"></div>
+          <div class="tarjeta tarjeta-bottom" style="left: 50%;">
+            <img src="https://prevn.cl/wp-content/uploads/2024/12/logo-MANUKA-2016.jpg" class="logo-superior" alt="Logo Manuka" loading="lazy">
+            <h4>2021-2023</h4>
+            <p><strong>Analista de Control de Gestión</strong></p>
+            <p>Manuka</p>
+            <button class="btn-funciones" data-job="manuka">
+              <span class="btn-text">Funciones</span>
+              <span class="btn-icon">📋</span>
+            </button>
+            <div class="funciones-detalle" id="manuka" style="display: none;">
+              <ul>
+                <li>Construcción de informes de gestión</li>
+                <li>Apoyo en el proceso presupuestario</li>
+                <li>Seguimiento de presupuestos por área</li>
               </ul>
             </div>
           </div>
           <!-- Práctica Profesional -->
           <div class="punto-laboral" style="left: 30%;"></div>
           <div class="tarjeta tarjeta-top" style="left: 30%;">
-            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQEJk0c0NCrXXw/company-logo_200_200/company-logo_200_200/0/1705060728234/saesa_logo?e=2147483647&v=beta&t=QPhhfDdCVrvKUVBmzvDmoSkWNVdTqG_HCzO7WmKZdVA" class="logo-superior">
+            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQEJk0c0NCrXXw/company-logo_200_200/company-logo_200_200/0/1705060728234/saesa_logo?e=2147483647&v=beta&t=QPhhfDdCVrvKUVBmzvDmoSkWNVdTqG_HCzO7WmKZdVA" class="logo-superior" alt="Logo Grupo SAESA" loading="lazy">
             <h4>2019</h4>
             <p><strong>Práctica Profesional</strong></p>
             <p>Grupo SAESA</p>
@@ -233,117 +202,24 @@
               </ul>
             </div>
           </div>
-          <!-- Analista de Datos -->
-          <div class="punto-laboral" style="left: 70%;"></div>
-          <div class="tarjeta tarjeta-top" style="left: 70%;">
-            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQGuUJIpjZ_wYg/company-logo_200_200/company-logo_200_200/0/1714680784596/adl_diagnostic_chile_logo?e=2147483647&v=beta&t=9EQ-0m0WXg8tqAa-Kik-MewIm1CNZiAzTvOiyNh2Amo" class="logo-superior">
-            <h4>2023-2026</h4>
-            <p><strong>Analista de Datos</strong></p>
-            <p>ADL Diagnostic Chile</p>
-            <button class="btn-funciones" data-job="adl">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="adl" style="display: none;">
-              <ul>
-                <li>Automatización y construcción dashboards</li>
-                <li>Generación de informes personalizados</li>
-                <li>Análisis estadístiticos y de Machine learning</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- Versión Móvil -->
-      <div class="mobile-carousel">
-        <div class="carousel-inner experiencia-carousel">
           <!-- Práctica Temprana -->
-          <div class="carousel-item">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKA6nOxlEo_1W9l6YiUKi5zhGdxRpN81rkXg&s" class="logo-superior">
+          <div class="punto-laboral" style="left: 10%;"></div>
+          <div class="tarjeta tarjeta-bottom" style="left: 10%;">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKA6nOxlEo_1W9l6YiUKi5zhGdxRpN81rkXg&s" class="logo-superior" alt="Logo Torres Garay" loading="lazy">
             <h4>2018</h4>
             <p><strong>Práctica Temprana</strong></p>
             <p>Torres Garay</p>
-            <button class="btn-funciones mobile" data-job="torres-garay-mobile">
+            <button class="btn-funciones" data-job="torres-garay">
               <span class="btn-text">Funciones</span>
               <span class="btn-icon">📋</span>
             </button>
-            <div class="funciones-detalle" id="torres-garay-mobile" style="display: none;">
+            <div class="funciones-detalle" id="torres-garay" style="display: none;">
               <ul>
-                <li>Apoyo en tareas administrativas</li>
-                <li>Organización de documentos</li>
-                <li>Atención al cliente básica</li>
-                <li>Manejo de archivo físico y digital</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Práctica Profesional -->
-          <div class="carousel-item">
-            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQEJk0c0NCrXXw/company-logo_200_200/company-logo_200_200/0/1705060728234/saesa_logo?e=2147483647&v=beta&t=QPhhfDdCVrvKUVBmzvDmoSkWNVdTqG_HCzO7WmKZdVA" class="logo-superior">
-            <h4>2019</h4>
-            <p><strong>Práctica Profesional</strong></p>
-            <p>Grupo SAESA</p>
-            <button class="btn-funciones mobile" data-job="saesa-mobile">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="saesa-mobile" style="display: none;">
-              <ul>
-                <li>Construcción de panel de control de gestión</li>
-                <li>Manejo de datos en Excel</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Analista de Control de Gestión -->
-          <div class="carousel-item">
-            <img src="https://prevn.cl/wp-content/uploads/2024/12/logo-MANUKA-2016.jpg" class="logo-superior">
-            <h4>2021-2023</h4>
-            <p><strong>Analista de Control de Gestión</strong></p>
-            <p>Manuka</p>
-            <button class="btn-funciones mobile" data-job="manuka-mobile">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="manuka-mobile" style="display: none;">
-              <ul>
-                <li>Construcción de informes de gestión</li>
-                <li>Apoyo en proceso de presupuestario</li>
-                <li>Seguimiento de presupuestos por área</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Analista de Datos -->
-          <div class="carousel-item">
-            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQGuUJIpjZ_wYg/company-logo_200_200/company-logo_200_200/0/1714680784596/adl_diagnostic_chile_logo?e=2147483647&v=beta&t=9EQ-0m0WXg8tqAa-Kik-MewIm1CNZiAzTvOiyNh2Amo" class="logo-superior">
-            <h4>2023-2026</h4>
-            <p><strong>Analista de Datos</strong></p>
-            <p>ADL Diagnostic Chile</p>
-            <button class="btn-funciones mobile" data-job="adl-mobile">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="adl-mobile" style="display: none;">
-              <ul>
-                <li>Automatización y construcción dashboards</li>
-                <li>Generación de informes personalizados</li>
-                <li>Análisis estadístiticos y de Machine learning</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Encargado Control de Gestión Operacional  -->
-          <div class="carousel-item">
-            <img src="https://play-lh.googleusercontent.com/jgeB-FtJQ-XWplb8bwIFxLqi_IWQZCwF0JBTl-WHUFG3Q2OHokPiffk5IWFrUc8rO6xVqz5T6m69owfwNSAFJw" class="logo-superior">
-            <h4>2026-Actualidad</h4>
-            <p><strong>Encargado Control de Gestión Operacional</strong></p>
-            <p>Compas Marine</p>
-            <button class="btn-funciones mobile" data-job="Compas-mobile">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="Compas-mobile" style="display: none;">
-              <ul>
-                <li>Seguimientos de costos operativos</li>
-                <li>Desarrollo de dahboards en PowerBI</li>
-                <li>Gestión y análisis de información operativa</li>
+                <li>Trabajo con sistema contable</li>
+                <li>Pago de leyes sociales</li>
+                <li>Cálculo de remuneraciones</li>
+                <li>Cálculo y pagos de IVA</li>
+                <li>Registros en libros de compraventa</li>
               </ul>
             </div>
           </div>
@@ -374,10 +250,10 @@
           </div>
           <div class="dashboard-info">
             <h3>Dashboard EERR</h3>
-            <p>Proyecto sobre el análisis cuentas contables, incluido comparación versus presupuesto.</p>
+            <p>Proyecto sobre el análisis de cuentas contables, incluida la comparación versus presupuesto.</p>
             <span class="etiqueta-powerbi">Power BI</span>
             <a href="https://app.powerbi.com/view?r=eyJrIjoiYzdkYzhkY2UtZTYyOS00M2M0LThjNTUtZDU5MWY3MzQ5NDg2IiwidCI6IjI2MmU2ZGRhLWFjZjUtNDg1NC05NjYwLTg4MDMyNTllNmRlMCJ9" 
-              target="_blank" 
+              target="_blank" rel="noopener" 
               class="btn-ver-proyecto">
               Ver proyecto
             </a>
@@ -401,18 +277,18 @@
             <h3>Crianza terneros</h3>
             <p>Proyecto sobre el análisis de alimentación, crecimiento y mortalidades durante crianza de terneros.</p>
             <span class="etiqueta-powerbi">Power BI</span>
-            <a href="Pendiente" target="_blank" class="btn-ver-proyecto">
+            <a href="Pendiente" target="_blank" rel="noopener" class="btn-ver-proyecto">
               Ver proyecto
             </a>
           </div>
         </div>
         -->
-        <!-- Concesiones acuicolas -->
+        <!-- Concesiones acuícolas -->
         <!--
         <div class="dashboard-card">
           <div class="dashboard-embed">
             <iframe 
-              title="Concesiones acuicolas" 
+              title="Concesiones acuícolas" 
               width="100%" 
               height="300" 
               src="https://app.powerbi.com/view?r=eyJrIjoiNjQxZmU4NTAtOTFhNy00NzA0LWI0MzEtMzc4YTkxNmRmNzNiIiwidCI6IjI2MmU2ZGRhLWFjZjUtNDg1NC05NjYwLTg4MDMyNTllNmRlMCJ9" 
@@ -421,11 +297,11 @@
             </iframe>
           </div>
           <div class="dashboard-info">
-            <h3>Concesiones acuicolas</h3>
+            <h3>Concesiones acuícolas</h3>
             <p>Proyecto sobre el análisis de las concesiones acuícolas con datos de SERNAPESCA.</p>
             <span class="etiqueta-powerbi">Power BI</span>
             <a href="https://app.powerbi.com/view?r=eyJrIjoiNjQxZmU4NTAtOTFhNy00NzA0LWI0MzEtMzc4YTkxNmRmNzNiIiwidCI6IjI2MmU2ZGRhLWFjZjUtNDg1NC05NjYwLTg4MDMyNTllNmRlMCJ9" 
-              target="_blank" 
+              target="_blank" rel="noopener" 
               class="btn-ver-proyecto">
               Ver proyecto
             </a>
@@ -437,41 +313,37 @@
           <div class="dashboard-embed python-project">
             <div class="python-carousel">
               <div class="python-track">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard EERR (Página 1).png" alt="Dashboard EERR (Página 1)">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard EERR (Página 2).png" alt="Dashboard EERR (Página 2)">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard EERR (Página 3).png" alt="Dashboard EERR (Página 3)">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard EERR (Filtros).png" alt="Dashboard EERR (Filtros)">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard EERR (Página 1).png" alt="Dashboard EERR (Página 1)" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard EERR (Página 2).png" alt="Dashboard EERR (Página 2)" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard EERR (Página 3).png" alt="Dashboard EERR (Página 3)" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard EERR (Filtros).png" alt="Dashboard EERR (Filtros)" loading="lazy">
               </div>
-              <button class="python-btn prev">&#10094;</button>
-              <button class="python-btn next">&#10095;</button>
-            </div>
-            <div class="overlay">
+              <button class="python-btn prev" aria-label="Imagen anterior">&#10094;</button>
+              <button class="python-btn next" aria-label="Imagen siguiente">&#10095;</button>
             </div>
           </div>
           <div class="dashboard-info">
             <h3>Estados de Resultados</h3>
-            <p>Proyecto sobre el análisis cuentas contables, incluido comparación versus presupuesto.</p>
+            <p>Proyecto sobre el análisis de cuentas contables, incluida la comparación versus presupuesto.</p>
             <div class="tecnologias-tags">
               <span class="etiqueta-powerbi">Power BI</span>
             </div>
           </div>
         </div>
-                <!-- Concesiones acuicolas -->
+                <!-- Concesiones acuícolas -->
         <div class="dashboard-card">
           <div class="dashboard-embed python-project">
             <div class="python-carousel">
               <div class="python-track">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard Concesiones acuicolas.png" alt="Dashboard Concesiones acuicolas">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard Concesiones acuicolas (Filtro).png" alt="Dashboard Concesiones acuicolas (Filtro)">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard Concesiones acuicolas.png" alt="Dashboard Concesiones acuícolas" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Portafolio/main/Images/Dashboard Concesiones acuicolas (Filtro).png" alt="Dashboard Concesiones acuícolas (Filtros)" loading="lazy">
               </div>
-              <button class="python-btn prev">&#10094;</button>
-              <button class="python-btn next">&#10095;</button>
-            </div>
-            <div class="overlay">
+              <button class="python-btn prev" aria-label="Imagen anterior">&#10094;</button>
+              <button class="python-btn next" aria-label="Imagen siguiente">&#10095;</button>
             </div>
           </div>
           <div class="dashboard-info">
-            <h3>Concesiones acuicolas</h3>
+            <h3>Concesiones acuícolas</h3>
             <p>Proyecto sobre el análisis de las concesiones acuícolas con datos de SERNAPESCA.</p>
             <div class="tecnologias-tags">
               <span class="etiqueta-powerbi">Power BI</span>
@@ -481,6 +353,10 @@
         <!-- Proyectos de Looker Studio -->
         <!-- Estadísticas Google Analytics Portafolio -->
         <div class="dashboard-card">
+          <a class="dashboard-preview-movil" href="https://lookerstudio.google.com/reporting/ffac8f52-3cf2-4b16-8836-cf962ce97e12/page/TZqHF" target="_blank" rel="noopener">
+            <img src="Images/Looker Estadisticas Google Analytics.png" alt="Vista previa del dashboard de Google Analytics" loading="lazy" onerror="this.remove()">
+            <span class="preview-cta">📊 Abrir dashboard interactivo</span>
+          </a>
           <div class="dashboard-embed">
             <iframe 
               title="Estadísticas Google Analytics Portafolio"
@@ -496,7 +372,7 @@
             <p>Proyecto sobre el análisis de las visitas a página de portafolio con Google Analytics.</p>
             <span class="etiqueta-looker">Looker Studio</span>
             <a href="https://lookerstudio.google.com/reporting/ffac8f52-3cf2-4b16-8836-cf962ce97e12/page/TZqHF" 
-              target="_blank" 
+              target="_blank" rel="noopener" 
               class="btn-ver-proyecto">
               Ver proyecto
             </a>
@@ -505,6 +381,10 @@
 
         <!-- Calidad Materia Prima -->
         <div class="dashboard-card">
+          <a class="dashboard-preview-movil" href="https://lookerstudio.google.com/reporting/09d3ed43-6a4b-49d7-b4e1-4c30fa16c913/page/p_s04st910id" target="_blank" rel="noopener">
+            <img src="Images/Looker Calidad Materia Prima.png" alt="Vista previa del dashboard de Calidad Materia Prima" loading="lazy" onerror="this.remove()">
+            <span class="preview-cta">📊 Abrir dashboard interactivo</span>
+          </a>
           <div class="dashboard-embed">
             <iframe 
               title="Calidad Materia Prima" 
@@ -517,10 +397,10 @@
           </div>
           <div class="dashboard-info">
             <h3>Calidad Materia Prima</h3>
-            <p>Proyecto sobre el análisis de materia prima (acuicola) por centro incluyendo monitoreo de defectos.</p>
+            <p>Proyecto sobre el análisis de materia prima (acuícola) por centro, incluyendo monitoreo de defectos.</p>
             <span class="etiqueta-looker">Looker Studio</span>
-            <a href="https://lookerstudio.google.com/embed/reporting/09d3ed43-6a4b-49d7-b4e1-4c30fa16c913/page/p_s04st910id" 
-              target="_blank" 
+            <a href="https://lookerstudio.google.com/reporting/09d3ed43-6a4b-49d7-b4e1-4c30fa16c913/page/p_s04st910id" 
+              target="_blank" rel="noopener" 
               class="btn-ver-proyecto">
               Ver proyecto
             </a>
@@ -532,19 +412,19 @@
           <div class="dashboard-embed python-project">
             <div class="python-carousel">
               <div class="python-track">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Matriz de Correlación.png" alt="Matriz de Correlación">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Dendograma.png" alt="Visualización Dendrograma">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Diagrama de Codo.png" alt="Método del codo">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Gráfico de siluetas.png" alt="Gráfico de siluetas">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Gráfico de cluster (GMM) con PCA.png" alt="Cluster GMM con PCA">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Matriz de Correlación.png" alt="Matriz de Correlación" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Dendograma.png" alt="Visualización Dendrograma" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Diagrama de Codo.png" alt="Método del codo" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Gráfico de siluetas.png" alt="Gráfico de siluetas" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/Analisis-de-Clustering-en-Python/main/Images/Gráfico de cluster (GMM) con PCA.png" alt="Cluster GMM con PCA" loading="lazy">
               </div>
-              <button class="python-btn prev">&#10094;</button>
-              <button class="python-btn next">&#10095;</button>
+              <button class="python-btn prev" aria-label="Imagen anterior">&#10094;</button>
+              <button class="python-btn next" aria-label="Imagen siguiente">&#10095;</button>
             </div>
             <div class="overlay">
               <div class="botones-proyecto">
-                <a href="https://juanpaillaguala.github.io/Analisis-de-Clustering-en-Python/" class="btn-ver-demo">Ver demo</a>
-                <a href="https://github.com/JuanPaillaguala/Analisis-de-Clustering-en-Python" class="btn-ver-codigo">Ver código</a>
+                <a href="https://juanpaillaguala.github.io/Analisis-de-Clustering-en-Python/" class="btn-ver-demo" target="_blank" rel="noopener">Ver demo</a>
+                <a href="https://github.com/JuanPaillaguala/Analisis-de-Clustering-en-Python" class="btn-ver-codigo" target="_blank" rel="noopener">Ver código</a>
               </div>
             </div>
           </div>
@@ -563,27 +443,27 @@
           <div class="dashboard-embed python-project">
             <div class="python-carousel">
               <div class="python-track">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/main/Images/Mapa_propiedades.png" alt="Mapa de propiedades">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/main/Images/Completitud%20de%20datos.png" alt="Completitud de Datos">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/main/Images/Distribucion%20precios.png" alt="Distribución de Precios">
-                <img src="https://raw.githubusercontent.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/main/Images/Relacion%20valor%20propiedad%20y%20m2%20construccion.png" alt="Relación valor-m2">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/main/Images/Mapa_propiedades.png" alt="Mapa de propiedades" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/main/Images/Completitud%20de%20datos.png" alt="Completitud de Datos" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/main/Images/Distribucion%20precios.png" alt="Distribución de Precios" loading="lazy">
+                <img src="https://raw.githubusercontent.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/main/Images/Relacion%20valor%20propiedad%20y%20m2%20construccion.png" alt="Relación valor-m2" loading="lazy">
               </div>
-              <button class="python-btn prev">&#10094;</button>
-              <button class="python-btn next">&#10095;</button>
+              <button class="python-btn prev" aria-label="Imagen anterior">&#10094;</button>
+              <button class="python-btn next" aria-label="Imagen siguiente">&#10095;</button>
             </div>
             <div class="overlay">
               <div class="botones-proyecto">
-                <a href="https://juanpaillaguala.github.io/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/" class="btn-ver-demo">Ver demo</a>
-                <a href="https://github.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt" class="btn-ver-codigo">Ver código</a>
+                <a href="https://juanpaillaguala.github.io/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt/" class="btn-ver-demo" target="_blank" rel="noopener">Ver demo</a>
+                <a href="https://github.com/JuanPaillaguala/An-lisis-de-Mercado-Inmobiliario-en-Puerto-Montt" class="btn-ver-codigo" target="_blank" rel="noopener">Ver código</a>
               </div>
             </div>
           </div>
           <div class="dashboard-info">
             <h3>Análisis Mercado Inmobiliario</h3>
-            <p>Aplicación de web scraping para la recolección de datos desde una página web, para un análisis del mercado de propiedades en venta en la ciudad Puerto Montt (Región de Los Lagos, Chile).</p>
+            <p>Aplicación de web scraping para la recolección de datos desde una página web para analizar el mercado de propiedades en venta en la ciudad Puerto Montt (Región de Los Lagos, Chile).</p>
             <div class="tecnologias-tags">
               <span class="etiqueta-python">Web scraping</span>
-              <span class="etiqueta-scikit">Selemium</span>
+              <span class="etiqueta-scikit">Selenium</span>
               <span class="etiqueta-data">Folium</span>
             </div>
           </div>
@@ -601,10 +481,10 @@
         <div class="tab-pane active" id="form-tab">
           <form action="https://formspree.io/f/xpwpbzwr" method="POST" class="formulario-contacto">
             <label for="nombre">Nombre:</label>
-            <input type="text" name="nombre" required>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required>
     
             <label for="correo">Correo:</label>
-            <input type="email" name="correo" required>
+            <input type="email" id="correo" name="correo" autocomplete="email" inputmode="email" required>
             
             <label for="asunto">Asunto:</label>
             <select name="asunto" id="asunto">
@@ -615,7 +495,7 @@
             </select>
     
             <label for="mensaje">Mensaje:</label>
-            <textarea name="mensaje" rows="4" required></textarea>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
     
             <div class="form-submit">
               <button type="submit" class="submit-btn">
@@ -628,16 +508,13 @@
       </div>
     </section>
 
-    <!-- Llamar JavaScript -->
-    <script src="script.js"></script>
-
- </body>
+  </main>
 
 <footer>
-    <p>© 2025 Juan Paillaguala Villarroel. Todos los derechos reservados.</p>
+    <p>© <span id="anio-actual">2026</span> Juan Paillaguala Villarroel. Todos los derechos reservados.</p>
     <ul class="footer-links">
         <li>
-            <a href="https://www.linkedin.com/in/juan-paillaguala-villarroel" target="_blank" class="linkedin-link">
+            <a href="https://www.linkedin.com/in/juan-paillaguala-villarroel" target="_blank" rel="noopener" class="linkedin-link">
                 <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                 </svg>
@@ -645,7 +522,7 @@
             </a>
         </li>
         <li>
-            <a href="https://github.com/juanpaillaguala" target="_blank" class="github-link">
+            <a href="https://github.com/juanpaillaguala" target="_blank" rel="noopener" class="github-link">
                 <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                 </svg>
@@ -654,4 +531,8 @@
         </li>
     </ul>
 </footer>
+
+  <!-- Llamar JavaScript -->
+  <script src="script.js"></script>
+</body>
 </html>
