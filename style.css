@@ -1293,9 +1293,23 @@ section {
   }
 
   .nav-toggle {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     margin-left: auto;
-    padding: 12px 8px;   /* área táctil de ~44px */
+    padding: 0;
+    width: 44px;         /* área táctil de 44px */
+    height: 44px;
+  }
+
+  /* Que la foto no se salga de la pantalla en celulares chicos */
+  header .perfil {
+    max-width: calc(100vw - 40px);
+    max-height: calc(100vw - 40px);
+  }
+
+  .portafolio-container {
+    padding: 0 20px;
   }
 
   #sticky-nav ul {
