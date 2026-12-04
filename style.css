@@ -41,7 +41,7 @@ header:before {
   right: 0;
   width: 100%;
   height: 100%;
-  background: url('Diseño.png') no-repeat top right;
+  background: url('Diseño.jpg') no-repeat top right;
   background-size: cover;
   opacity: 0.7;
   z-index: 0;
@@ -360,32 +360,6 @@ header {
   top: 9px;
 }
 
-/* Responsive: mostrar hamburguesa y ocultar menú */
-@media screen and (max-width: 768px) {
-  .nav-toggle {
-    display: block;
-  }
-  #sticky-nav ul {
-    display: none;
-    flex-direction: column;
-    background: linear-gradient(135deg, rgba(80, 160, 165, 0.97) 0%, rgba(60, 140, 145, 0.97) 100%);
-    position: relative;
-    top: 0px;
-    left: 0;
-    width: 100%;
-    padding: 20px 0;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-    z-index: 2500;
-  }
-  #sticky-nav ul.open {
-    display: flex;
-  }
-  #sticky-nav ul li {
-    margin: 12px 0;
-    text-align: center;
-  }
-}
-
 /* ----- CONTENIDO PRINCIPAL ----- */
 main {
   padding: 20px 60px;
@@ -420,42 +394,6 @@ section#contacto {
   max-width: none;
   padding-left: 0;
   padding-right: 0;
-}
-
-/* Media queries para responsive */
-@media screen and (max-width: 768px) {
-  .nav-container {
-    flex-direction: column;
-    padding: 0px;
-    height: auto; /* Asegurarse de que la altura sea automática */
-  }
-  
-  .nav-name {
-    display: none; /* Ocultar el nombre en pantallas pequeñas */
-  }
-  
-  #sticky-nav ul {
-    flex-wrap: nowrap; /* Mantener los elementos en una línea */
-    justify-content: center; /* Centrar los elementos de navegación */
-    width: 100%;
-    overflow-x: auto; /* Permitir desplazamiento horizontal si hay muchos elementos */
-    -webkit-overflow-scrolling: touch; /* Mejor experiencia en iOS */
-    scrollbar-width: none; /* Ocultar la barra de desplazamiento en Firefox */
-    padding-bottom: 5px; /* Espacio para posible barra de desplazamiento */
-  }
-  
-  /* Ocultar la barra de desplazamiento en Chrome y Safari */
-  #sticky-nav ul::-webkit-scrollbar {
-    display: none;
-  }
-
-  #sticky-nav ul li {
-    margin: 5px 10px 5px 0; /* Margen a la derecha y sin margen a la izquierda */
-  }
-  
-  #sticky-nav.sticky {
-    max-height: none; /* Asegura que no haya restricción de altura en modo sticky */
-  }
 }
 
 /* ----- TIMELINE ESTUDIOS & EXPERIENCIA (ESCRITORIO) ----- */
@@ -752,25 +690,6 @@ section#contacto {
 
 .funciones-detalle.closing {
   animation: slideUp 0.3s ease-out;
-}
-
-/* Ajustes para versión móvil */
-@media (max-width: 768px) {
-  .btn-funciones.mobile {
-    font-size: 0.8rem;
-    padding: 6px 12px;
-    margin-top: 8px;
-  }
-  
-  .funciones-detalle {
-    padding: 12px;
-    margin-top: 8px;
-  }
-  
-  .funciones-detalle li {
-    font-size: 0.85rem;
-    padding: 4px 0;
-  }
 }
 
 /* Botón cuando las funciones están desplegadas */
@@ -1207,197 +1126,6 @@ section#contacto {
   font-size: 1.1em; /* Reducido de 1.2em */
 }
 
-/* Ajustes responsivos para dispositivos más pequeños */
-@media screen and (max-width: 768px) {
-  .formulario-contacto {
-    max-width: 100%;
-    padding: 12px;
-    margin-bottom: 0;
-  }
-  
-  .formulario-contacto label {
-    margin-bottom: 2px;
-    font-size: 0.85rem;
-  }
-  
-  .formulario-contacto input,
-  .formulario-contacto textarea,
-  .formulario-contacto select {
-    padding: 6px 8px;
-    margin-bottom: 8px;
-    font-size: 0.9rem;
-  }
-  
-  .formulario-contacto textarea {
-    height: 60px;
-    min-height: 40px;
-  }
-  
-  .submit-btn {
-    padding: 6px 14px;
-    font-size: 0.9rem;
-  }
-  
-  .btn-text {
-    margin-right: 4px;
-    font-size: 0.9rem;
-  }
-  
-  .btn-icon {
-    font-size: 1em;
-  }
-}
-
-/* Ajustes para pantallas muy pequeñas */
-@media screen and (max-width: 360px) {
-  .formulario-contacto {
-    padding: 10px;
-  }
-  
-  .formulario-contacto label {
-    font-size: 0.8rem;
-    margin-bottom: 1px;
-  }
-  
-  .formulario-contacto input,
-  .formulario-contacto textarea,
-  .formulario-contacto select {
-    padding: 5px 7px;
-    margin-bottom: 6px;
-    font-size: 0.85rem;
-  }
-  
-  .formulario-contacto textarea {
-    height: 50px;
-  }
-  
-  .form-submit {
-    margin-top: 2px;
-  }
-}
-
-/* ----- CARRUSEL MÓVIL ----- */
-.mobile-carousel {
-  display: none;
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-  margin: 30px 0 50px; /* Añadido margen inferior para los indicadores */
-}
-
-.carousel-inner {
-  display: flex;
-  transition: transform 0.7s ease-in-out;
-  width: 100%; /* Asegura que ocupe todo el ancho */
-}
-
-.carousel-item {
-  min-width: 100vw;      /* Ocupa todo el ancho de la ventana */
-  max-width: none;       /* Sin límite de ancho */
-  margin: 0;             /* Sin margen lateral */
-  flex-shrink: 0;
-  text-align: center;
-  padding: 24px 0;       /* Padding solo vertical para aprovechar el ancho */
-  background: white;
-  border-radius: 0;      /* Sin bordes redondeados para que llegue a los extremos */
-  box-shadow: none;      /* Sin sombra para evitar recortes en los bordes */
-  box-sizing: border-box;
-}
-
-.carousel-item img {
-  width: 60px;
-  height: 60px;
-  object-fit: contain;
-  margin-bottom: 15px;
-}
-
-/* Botones de navegación del carrusel */
-.carousel-prev,
-.carousel-next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background-color: var(--principal);
-  color: white;
-  border: none;
-  border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  font-size: 18px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  z-index: 5;
-  opacity: 0.7;
-  transition: opacity 0.3s;
-}
-
-.carousel-prev:hover,
-.carousel-next:hover {
-  opacity: 1;
-}
-
-.carousel-prev {
-  left: 10px;
-}
-
-.carousel-next {
-  right: 10px;
-}
-
-/* Indicadores del carrusel */
-.carousel-indicators {
-  position: absolute;
-  bottom: -25px; /* Posición ajustada */
-  left: 0;
-  right: 0;
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  padding: 10px 0;
-}
-
-.carousel-indicators span {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background-color: #ddd;
-  cursor: pointer;
-  transition: background-color 0.3s;
-}
-
-.carousel-indicators span.active {
-  background-color: var(--principal);
-}
-
-/* Hacer visible el carrusel en móvil */
-@media screen and (max-width: 768px) {
-  .timeline-estudios,
-  .timeline-laboral {
-    display: none;
-  }
-
-  body {
-    padding: 0; /* Eliminar padding innecesario */
-  }
-  
-  .mobile-carousel {
-    display: block;
-    width: 100vw;
-    position: relative;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
-    max-width: none;
-    border-radius: 0;
-    padding-left: 0;
-    padding-right: 0;
-    background-color: #e6f7f8;
-  }
-}
-
 /* ----- CV Y REDES ----- */
 .cv-download-button,
 .header-linkedin {
@@ -1525,4 +1253,259 @@ section#contacto {
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(-10px);}
   to { opacity: 1; transform: translateY(0);}
+}
+/* =====================================================
+   AJUSTES MÓVILES
+   ===================================================== */
+
+/* Que el menú fijo no tape el título al saltar a una sección */
+section {
+  scroll-margin-top: 70px;
+}
+
+/* Vista previa de dashboards (solo se muestra en móvil) */
+.dashboard-preview-movil {
+  display: none;
+}
+
+/* Ícono hamburguesa → X */
+.nav-toggle.open .hamburger {
+  background: transparent;
+}
+.nav-toggle.open .hamburger::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+.nav-toggle.open .hamburger::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+@media screen and (max-width: 768px) {
+  main {
+    padding: 20px 0;
+  }
+
+  /* ----- Menú ----- */
+  .nav-container {
+    flex-wrap: wrap;
+    padding: 6px 16px;
+  }
+
+  .nav-toggle {
+    display: block;
+    margin-left: auto;
+    padding: 12px 8px;   /* área táctil de ~44px */
+  }
+
+  #sticky-nav ul {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    padding: 8px 0 12px;
+  }
+
+  #sticky-nav ul.open {
+    display: flex;
+  }
+
+  #sticky-nav ul li {
+    margin: 0;
+    text-align: center;
+  }
+
+  #sticky-nav ul li a {
+    display: block;
+    padding: 12px 8px;   /* área táctil de ~44px */
+    font-size: 1rem;
+  }
+
+  /* ----- Timeline vertical (Estudios y Experiencia) ----- */
+  .timeline-estudios,
+  .timeline-laboral {
+    height: auto;
+    margin: 10px 0 0;
+    padding: 0;
+  }
+
+  .timeline-estudios.hidden,
+  .timeline-laboral.hidden {
+    opacity: 1;
+  }
+
+  .linea-estudios,
+  .linea-laboral {
+    position: relative;
+    top: auto;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding-left: 34px;
+    transform: none;
+    background: none;
+    animation: none;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  /* Línea vertical */
+  .linea-estudios::before,
+  .linea-laboral::before {
+    content: '';
+    position: absolute;
+    left: 11px;
+    top: 10px;
+    bottom: 10px;
+    width: 4px;
+    border-radius: 2px;
+  }
+  .linea-estudios::before { background: #F0E68C; }
+  .linea-laboral::before  { background: #FFB3BA; }
+
+  .punto-conector,
+  .punto-laboral {
+    display: none;
+  }
+
+  .tarjeta,
+  .tarjeta-top,
+  .tarjeta-bottom {
+    position: relative;
+    left: auto !important;
+    top: auto;
+    width: auto;
+    transform: none;
+    opacity: 1;
+    animation: none;
+    text-align: left;
+    padding: 14px 16px;
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    column-gap: 12px;
+    align-items: center;
+  }
+
+  .tarjeta:hover {
+    transform: none;
+  }
+
+  .tarjeta > * {
+    grid-column: 2;
+  }
+
+  .tarjeta > .logo-superior {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    align-self: start;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+  }
+
+  .tarjeta h4 {
+    color: var(--principal);
+    font-size: 0.95rem;
+  }
+
+  /* Punto de cada tarjeta sobre la línea vertical */
+  .timeline-estudios .tarjeta::before,
+  .timeline-laboral .tarjeta::before,
+  .timeline-estudios .tarjeta-top::before,
+  .timeline-laboral .tarjeta-top::before,
+  .timeline-estudios .tarjeta-bottom::before,
+  .timeline-laboral .tarjeta-bottom::before {
+    left: -32px;
+    top: 20px;
+    bottom: auto;
+    width: 18px;
+    height: 18px;
+    border: 3px solid;
+    border-radius: 50%;
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+  .timeline-estudios .tarjeta::before {
+    background: yellow;
+    border-color: lightgoldenrodyellow;
+  }
+  .timeline-laboral .tarjeta::before {
+    background: #FF9AA2;
+    border-color: #FFB3BA;
+  }
+
+  .tarjeta .btn-funciones {
+    justify-self: start;
+    margin: 10px 0 0;
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+
+  .tarjeta .funciones-detalle {
+    grid-column: 1 / -1;
+  }
+
+  /* ----- Formulario: 16px evita el zoom automático de iOS ----- */
+  .formulario-contacto {
+    max-width: none;
+    margin: 0 16px;
+    padding: 18px 16px;
+  }
+
+  .formulario-contacto input,
+  .formulario-contacto textarea,
+  .formulario-contacto select {
+    font-size: 16px;
+    padding: 12px;
+    min-height: 44px;
+  }
+
+  .formulario-contacto textarea {
+    height: 120px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    min-height: 48px;
+    font-size: 1rem;
+  }
+
+  /* ----- Dashboards de Looker: captura + botón en vez de iframe ----- */
+  .dashboard-preview-movil {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    aspect-ratio: 16 / 9;
+    padding: 14px;
+    background: linear-gradient(135deg, #4285F4 0%, var(--principal) 100%);
+    text-decoration: none !important;
+    overflow: hidden;
+  }
+
+  .dashboard-preview-movil img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    background: #fff;
+  }
+
+  .dashboard-preview-movil .preview-cta {
+    position: relative;
+    background: rgba(255, 255, 255, 0.95);
+    color: #306998;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 18px;
+    border-radius: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  .dashboard-preview-movil + .dashboard-embed {
+    display: none;
+  }
 }

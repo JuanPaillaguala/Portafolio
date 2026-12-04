@@ -26,7 +26,7 @@ Seguimiento de Eventos: Implementación de Google Analytics para métricas de us
 ├── style.css               # Estilos CSS
 ├── script.js               # Elementos JavaScript
 ├── Foto.jpg                # Foto de perfil
-├── Diseño.png              # Imagen de fondo para el header
+├── Diseño.jpg              # Imagen de fondo para el header
 ├── favicon.png             # Icono del sitio
 └── Curriculum Vitae Juan Paillaguala.pdf  # CV descargable
 
