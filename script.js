@@ -94,15 +94,43 @@ function initPythonCarousels() {
       updateCarousel();
     }
 
+    // Pase automático cada 4 segundos; se pausa unos segundos al interactuar
+    let autoplayId;
+    function startAutoplay() {
+      clearInterval(autoplayId);
+      autoplayId = setInterval(nextSlide, 4000);
+    }
+    function pauseAutoplay() {
+      clearInterval(autoplayId);
+      clearTimeout(carousel._resumeId);
+      carousel._resumeId = setTimeout(startAutoplay, 8000);
+    }
+
     // Event listeners para los botones
-    btnNext.addEventListener('click', nextSlide);
-    btnPrev.addEventListener('click', prevSlide);
+    btnNext.addEventListener('click', () => { nextSlide(); pauseAutoplay(); });
+    btnPrev.addEventListener('click', () => { prevSlide(); pauseAutoplay(); });
+
+    // Deslizar con el dedo (móvil)
+    let startX = null, startY = null;
+    track.addEventListener('touchstart', e => {
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+      pauseAutoplay();
+    }, { passive: true });
+    track.addEventListener('touchend', e => {
+      if (startX === null) return;
+      const dx = e.changedTouches[0].clientX - startX;
+      const dy = e.changedTouches[0].clientY - startY;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+        dx < 0 ? nextSlide() : prevSlide();
+      }
+      startX = startY = null;
+    });
 
     // Actualizar en resize (para este carrusel específico)
     window.addEventListener('resize', updateCarousel);
 
-    // Pase automático cada 4 segundos
-    setInterval(nextSlide, 4000);
+    startAutoplay();
 
     // Inicializar
     updateCarousel();
