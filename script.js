@@ -63,177 +63,7 @@ function initTimelines() {
 }
 
 // =====================================
-// 2. CARRUSEL AUTOMÁTICO MÓVIL
-// =====================================
-function initMobileCarousels() {
-  // Solo ejecutar si estamos en móvil
-  if (!isMobile()) return;
-  
-  const mobileCarousels = document.querySelectorAll('.mobile-carousel');
-  
-  mobileCarousels.forEach(function(carousel, carouselIndex) {
-    // Limpiar carruseles existentes
-    const existingButtons = carousel.querySelectorAll('.carousel-prev, .carousel-next, .carousel-indicators');
-    existingButtons.forEach(btn => btn.remove());
-    
-    const carouselInner = carousel.querySelector('.carousel-inner');
-    const items = carousel.querySelectorAll('.carousel-item');
-    
-    if (!carouselInner || items.length === 0) return;
-    
-    let currentIndex = 0;
-    const totalItems = items.length;
-    let intervalId;
-    
-    // Función para mover el carrusel a un índice específico
-    function moveToIndex(index) {
-      currentIndex = index;
-      carouselInner.style.transform = `translateX(-${currentIndex * 100}%)`;
-      updateIndicators();
-    }
-    
-    // Función para mover al siguiente item
-    function moveNext() {
-      currentIndex = (currentIndex + 1) % totalItems;
-      moveToIndex(currentIndex);
-    }
-    
-    // Función para mover al item anterior
-    function movePrev() {
-      currentIndex = (currentIndex - 1 + totalItems) % totalItems;
-      moveToIndex(currentIndex);
-    }
-    
-    // Iniciar la reproducción automática
-    function startAutoplay() {
-      clearInterval(intervalId); // Limpiar cualquier intervalo existente
-      intervalId = setInterval(moveNext, 3000); // Cambiar cada 3 segundos
-    }
-    
-    // Detener la reproducción automática
-    function stopAutoplay() {
-      clearInterval(intervalId);
-    }
-    
-    // Crear botones de navegación
-    function createNavigationButtons() {
-      // Botón anterior
-      const prevButton = document.createElement('button');
-      prevButton.className = 'carousel-prev';
-      prevButton.innerHTML = '&#8249;';
-      prevButton.setAttribute('aria-label', 'Anterior');
-      prevButton.addEventListener('click', function() {
-        stopAutoplay();
-        movePrev();
-        startAutoplay();
-      });
-      
-      // Botón siguiente
-      const nextButton = document.createElement('button');
-      nextButton.className = 'carousel-next';
-      nextButton.innerHTML = '&#8250;';
-      nextButton.setAttribute('aria-label', 'Siguiente');
-      nextButton.addEventListener('click', function() {
-        stopAutoplay();
-        moveNext();
-        startAutoplay();
-      });
-      
-      // Añadir los botones al carrusel
-      carousel.appendChild(prevButton);
-      carousel.appendChild(nextButton);
-    }
-    
-    // Crear indicadores de posición
-    function createIndicators() {
-      const indicators = document.createElement('div');
-      indicators.className = 'carousel-indicators';
-      
-      for (let i = 0; i < totalItems; i++) {
-        const dot = document.createElement('span');
-        dot.className = i === 0 ? 'active' : '';
-        dot.dataset.index = i;
-        dot.setAttribute('aria-label', `Ir a experiencia ${i + 1}`);
-        dot.addEventListener('click', function() {
-          const clickedIndex = parseInt(this.dataset.index);
-          stopAutoplay();
-          moveToIndex(clickedIndex);
-          startAutoplay();
-        });
-        indicators.appendChild(dot);
-      }
-      
-      carousel.appendChild(indicators);
-    }
-    
-    // Actualizar los indicadores
-    function updateIndicators() {
-      const dots = carousel.querySelectorAll('.carousel-indicators span');
-      dots.forEach((dot, i) => {
-        dot.className = i === currentIndex ? 'active' : '';
-      });
-    }
-    
-    // Eventos de touch para móvil
-    let startX, startY, currentX, currentY;
-    let isDragging = false;
-    
-    carouselInner.addEventListener('touchstart', function(e) {
-      startX = e.touches[0].clientX;
-      startY = e.touches[0].clientY;
-      stopAutoplay();
-    });
-    
-    carouselInner.addEventListener('touchmove', function(e) {
-      if (!startX || !startY) return;
-      
-      currentX = e.touches[0].clientX;
-      currentY = e.touches[0].clientY;
-      
-      const diffX = startX - currentX;
-      const diffY = startY - currentY;
-      
-      if (Math.abs(diffX) > Math.abs(diffY)) {
-        e.preventDefault();
-        isDragging = true;
-      }
-    });
-    
-    carouselInner.addEventListener('touchend', function(e) {
-      if (!isDragging) {
-        startAutoplay();
-        return;
-      }
-      
-      const diffX = startX - currentX;
-      
-      if (Math.abs(diffX) > 50) { // Mínimo de 50px para activar
-        if (diffX > 0) {
-          moveNext();
-        } else {
-          movePrev();
-        }
-      }
-      
-      startX = startY = currentX = currentY = null;
-      isDragging = false;
-      startAutoplay();
-    });
-    
-    // Detener autoplay al interactuar
-    carousel.addEventListener('mouseenter', stopAutoplay);
-    carousel.addEventListener('mouseleave', startAutoplay);
-    
-    // Inicializar el carrusel
-    createNavigationButtons();
-    createIndicators();
-    moveToIndex(0); // Inicializar en la primera posición
-    startAutoplay();
-  });
-}
-
-// =====================================
-// 3. CARRUSEL DE PYTHON
+// 2. CARRUSEL DE PYTHON
 // =====================================
 function initPythonCarousels() {
   const carousels = document.querySelectorAll('.python-carousel');  // Selecciona TODOS los carruseles (cambia a .clustering-carousel si no cambias clases)
@@ -280,7 +110,7 @@ function initPythonCarousels() {
 }
 
 // =====================================
-// 4. MENÚ STICKY DE NAVEGACIÓN
+// 3. MENÚ STICKY DE NAVEGACIÓN
 // =====================================
 function initStickyNav() {
   const nav = document.getElementById('sticky-nav');
@@ -307,7 +137,7 @@ function initStickyNav() {
 }
 
 // =====================================
-// 5. MENÚ HAMBURGUESA MÓVIL
+// 4. MENÚ HAMBURGUESA MÓVIL
 // =====================================
 function initMobileMenu() {
   const navToggle = document.querySelector('.nav-toggle');
@@ -315,13 +145,32 @@ function initMobileMenu() {
   
   if (!navToggle || !navMenu) return;
   
+  function setMenu(open) {
+    navMenu.classList.toggle('open', open);
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  }
+  
   navToggle.addEventListener('click', function() {
-    navMenu.classList.toggle('open');
+    setMenu(!navMenu.classList.contains('open'));
+  });
+  
+  // Cerrar el menú al elegir una sección
+  navMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => setMenu(false));
+  });
+  
+  // Cerrar el menú al tocar fuera de él
+  document.addEventListener('click', function(e) {
+    if (navMenu.classList.contains('open') && !e.target.closest('#sticky-nav')) {
+      setMenu(false);
+    }
   });
 }
 
 // =====================================
-// 6. TRACKING DE EVENTOS (Google Analytics)
+// 5. TRACKING DE EVENTOS (Google Analytics)
 // =====================================
 function initEventTracking() {
   document.addEventListener('click', function(event) {
@@ -352,14 +201,13 @@ function initEventTracking() {
 }
 
 // =====================================
-// 7. INICIALIZACIÓN PRINCIPAL
+// 6. INICIALIZACIÓN PRINCIPAL
 // =====================================
 document.addEventListener('DOMContentLoaded', function() {
   console.log('🚀 Inicializando Portfolio...');
   
   // Inicializar todos los módulos
   initTimelines();
-  initMobileCarousels();
   initPythonCarousels();
   initStickyNav();
   initMobileMenu();
@@ -372,7 +220,7 @@ document.addEventListener('DOMContentLoaded', function() {
   console.log('✅ Portfolio inicializado correctamente');
 });
 // =====================================
-// 8. BOTONES DE FUNCIONES - EXPERIENCIA
+// 7. BOTONES DE FUNCIONES - EXPERIENCIA
 // =====================================
 function initJobFunctions() {
   const funcionesBotones = document.querySelectorAll('.btn-funciones');
@@ -432,7 +280,7 @@ function initJobFunctions() {
 }
 
 // =====================================
-// 9. FUNCIONES DE UTILIDAD
+// 8. FUNCIONES DE UTILIDAD
 // =====================================
 
 // Función para hacer scroll suave a una sección
@@ -465,32 +313,13 @@ function debounce(func, wait) {
   };
 }
 // Manejar cambios de tamaño de ventana
+// En móvil, mostrar/ocultar la barra del navegador dispara "resize" solo
+// cambiando el alto; por eso solo reaccionamos a cambios de ancho.
+let lastWidth = window.innerWidth;
 function handleResize() {
-  // Cerrar todas las funciones cuando cambie el tamaño de pantalla
+  if (window.innerWidth === lastWidth) return;
+  lastWidth = window.innerWidth;
   closeAllJobFunctions();
-  
-  // Reinicializar carruseles si es necesario
-  if (isMobile()) {
-    // Asegurar que los carruseles funcionen correctamente en móvil
-    initMobileCarousels();
-  }
-}
-
-function getContextButtons(button) {
-  // Determinar si estamos en timeline o carrusel móvil
-  const timelineContainer = button.closest('.timeline-laboral, .timeline-estudios');
-  const carouselContainer = button.closest('.mobile-carousel');
-  
-  if (timelineContainer) {
-    // Si estamos en timeline, solo considerar botones del timeline
-    return timelineContainer.querySelectorAll('.btn-funciones');
-  } else if (carouselContainer) {
-    // Si estamos en carrusel móvil, solo considerar botones del carrusel
-    return carouselContainer.querySelectorAll('.btn-funciones');
-  } else {
-    // Fallback: todos los botones
-    return document.querySelectorAll('.btn-funciones');
-  }
 }
 
 // Función para cerrar todas las funciones abiertas

@@ -48,10 +48,10 @@
   <nav id="sticky-nav">
   <div class="nav-container">
     <div class="nav-name">Juan Paillaguala</div>
-    <button class="nav-toggle" aria-label="Abrir menú">
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
       <span class="hamburger"></span>
     </button>
-    <ul>
+    <ul id="nav-menu">
       <li><a href="#Inicio">Inicio</a></li>
       <li><a href="#sobre-mi">Sobre mí</a></li>
       <li><a href="#estudios">Estudios</a></li>
@@ -79,72 +79,40 @@
     <section id="estudios">
       <h2 class="seccion-titulo">🎓 Estudios</h2>
       
-      <!-- Versión Escritorio -->
+      <!-- Timeline (escritorio: horizontal / móvil: vertical) -->
       <div class="timeline-estudios">
         <div class="linea-estudios">
-          <div class="tarjeta tarjeta-bottom" style="left: 10%;">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zCfxZ6-m6w5LEI3KRElEXzfAEVFZs8inGg&s" class="logo-superior">
-            <h4>2010-2014</h4>
-            <p><strong>Técnico en Contabilidad</strong></p>
-            <p>Liceo Politécnico de Castro</p>
+          <div class="tarjeta tarjeta-top" style="left: 85%;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Universidad-autonoma-de-chile.png" class="logo-superior" alt="Logo Universidad Autónoma de Chile">
+            <h4>2025</h4>
+            <p><strong>Diplomado Python y Data Science</strong></p>
+            <p>Universidad Autónoma de Chile</p>
           </div>
-          <div class="punto-conector" style="left: 10%;"></div>
-          <div class=".punto-conector + .tarjeta" style="left: 10%;"></div>
-
-
-
-          <div class="tarjeta tarjeta-top" style="left: 40%;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Escudo_uaustralchile.png" class="logo-superior">
-            <h4>2015-2020</h4>
-            <p><strong>Ingeniería en Información</strong></p>
-            <p>Universidad Austral de Chile</p>
-          </div>
-          <div class="punto-conector" style="left: 40%;"></div>
+          <div class="punto-conector" style="left: 85%;"></div>
 
           <div class="tarjeta tarjeta-bottom" style="left: 60%;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Isologo_FEN_Universidad_de_Chile.png" class="logo-superior">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Isologo_FEN_Universidad_de_Chile.png" class="logo-superior" alt="Logo Universidad de Chile">
             <h4>2023</h4>
             <p><strong>Diplomado Data Science</strong></p>
             <p>FCFM Universidad de Chile</p>
           </div>
           <div class="punto-conector" style="left: 60%;"></div>
 
-          <div class="tarjeta tarjeta-top" style="left: 85%;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Universidad-autonoma-de-chile.png" class="logo-superior">
-            <h4>2025</h4>
-            <p><strong>Diplomado Python y Data Science</strong></p>
-            <p>Universidad Autónoma de Chile</p>
-          </div>
-          <div class="punto-conector" style="left: 85%;"></div>
-        </div>
-      </div>
-      <!-- Versión Móvil -->
-      <div class="mobile-carousel">
-        <div class="carousel-inner estudios-carousel">
-          <div class="carousel-item">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zCfxZ6-m6w5LEI3KRElEXzfAEVFZs8inGg&s" class="logo-superior">
-            <h4>2010-2014</h4>
-            <p><strong>Técnico en Contabilidad</strong></p>
-            <p>Liceo Politécnico de Castro</p>
-          </div>
-          <div class="carousel-item">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Escudo_uaustralchile.png" class="logo-superior">
+          <div class="tarjeta tarjeta-top" style="left: 40%;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Escudo_uaustralchile.png" class="logo-superior" alt="Logo Universidad Austral de Chile">
             <h4>2015-2020</h4>
             <p><strong>Ingeniería en Información</strong></p>
             <p>Universidad Austral de Chile</p>
           </div>
-          <div class="carousel-item">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Isologo_FEN_Universidad_de_Chile.png" class="logo-superior">
-            <h4>2023</h4>
-            <p><strong>Diplomado Data Science</strong></p>
-            <p>FCFM Universidad de Chile</p>
+          <div class="punto-conector" style="left: 40%;"></div>
+
+          <div class="tarjeta tarjeta-bottom" style="left: 10%;">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zCfxZ6-m6w5LEI3KRElEXzfAEVFZs8inGg&s" class="logo-superior" alt="Logo Liceo Politécnico de Castro">
+            <h4>2010-2014</h4>
+            <p><strong>Técnico en Contabilidad</strong></p>
+            <p>Liceo Politécnico de Castro</p>
           </div>
-          <div class="carousel-item">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Universidad-autonoma-de-chile.png" class="logo-superior">
-            <h4>2025</h4>
-            <p><strong>Diplomado Python y Data Science</strong></p>
-            <p>Universidad Autónoma de Chile</p>
-          </div>
+          <div class="punto-conector" style="left: 10%;"></div>
         </div>
       </div>
     </section>
@@ -153,49 +121,9 @@
     <section id="experiencia">
       <h2 class="seccion-titulo">💼 Experiencia Laboral</h2>
 
-      <!-- Versión Escritorio -->
+      <!-- Timeline (escritorio: horizontal / móvil: vertical) -->
       <div class="timeline-laboral">
         <div class="linea-laboral">
-          <!-- Práctica Temprana -->
-          <div class="punto-laboral" style="left: 10%;"></div>
-          <div class="tarjeta tarjeta-bottom" style="left: 10%;">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKA6nOxlEo_1W9l6YiUKi5zhGdxRpN81rkXg&s" class="logo-superior">
-            <h4>2018</h4>
-            <p><strong>Práctica Temprana</strong></p>
-            <p>Torres Garay</p>
-            <button class="btn-funciones" data-job="torres-garay">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="torres-garay" style="display: none;">
-              <ul>
-                <li>Trabajo con sistema contable</li>
-                <li>Pago de leyes sociales</li>
-                <li>Cálculo de remuneraciones</li>
-                <li>Cálculo y pagos de IVA</li>
-                <li>Registros en libros de compraventa</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Analista de Control de Gestión -->
-          <div class="punto-laboral" style="left: 50%;"></div>
-          <div class="tarjeta tarjeta-bottom" style="left: 50%;">
-            <img src="https://prevn.cl/wp-content/uploads/2024/12/logo-MANUKA-2016.jpg" class="logo-superior">
-            <h4>2021-2023</h4>
-            <p><strong>Analista de Control de gestión</strong></p>
-            <p>Manuka</p>
-            <button class="btn-funciones" data-job="manuka">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="manuka" style="display: none;">
-              <ul>
-                <li>Construcción de informes de gestión</li>
-                <li>Apoyo en proceso de presupuestario</li>
-                <li>Seguimiento de presupuestos por área</li>
-              </ul>
-            </div>
-          </div>
           <!-- Encargado Control de Gestión Operacional -->
           <div class="punto-laboral" style="left: 90%;"></div>
           <div class="tarjeta tarjeta-bottom" style="left: 90%;">
@@ -212,24 +140,6 @@
                 <li>Seguimientos de costos operativos</li>
                 <li>Desarrollo de dahboards en PowerBI</li>
                 <li>Gestión y análisis de información operativa</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Práctica Profesional -->
-          <div class="punto-laboral" style="left: 30%;"></div>
-          <div class="tarjeta tarjeta-top" style="left: 30%;">
-            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQEJk0c0NCrXXw/company-logo_200_200/company-logo_200_200/0/1705060728234/saesa_logo?e=2147483647&v=beta&t=QPhhfDdCVrvKUVBmzvDmoSkWNVdTqG_HCzO7WmKZdVA" class="logo-superior">
-            <h4>2019</h4>
-            <p><strong>Práctica Profesional</strong></p>
-            <p>Grupo SAESA</p>
-            <button class="btn-funciones" data-job="saesa">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="saesa" style="display: none;">
-              <ul>
-                <li>Construcción de panel de control de gestión</li>
-                <li>Manejo de datos en Excel</li>
               </ul>
             </div>
           </div>
@@ -252,58 +162,18 @@
               </ul>
             </div>
           </div>
-        </div>
-      </div>
-      <!-- Versión Móvil -->
-      <div class="mobile-carousel">
-        <div class="carousel-inner experiencia-carousel">
-          <!-- Práctica Temprana -->
-          <div class="carousel-item">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKA6nOxlEo_1W9l6YiUKi5zhGdxRpN81rkXg&s" class="logo-superior">
-            <h4>2018</h4>
-            <p><strong>Práctica Temprana</strong></p>
-            <p>Torres Garay</p>
-            <button class="btn-funciones mobile" data-job="torres-garay-mobile">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="torres-garay-mobile" style="display: none;">
-              <ul>
-                <li>Apoyo en tareas administrativas</li>
-                <li>Organización de documentos</li>
-                <li>Atención al cliente básica</li>
-                <li>Manejo de archivo físico y digital</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Práctica Profesional -->
-          <div class="carousel-item">
-            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQEJk0c0NCrXXw/company-logo_200_200/company-logo_200_200/0/1705060728234/saesa_logo?e=2147483647&v=beta&t=QPhhfDdCVrvKUVBmzvDmoSkWNVdTqG_HCzO7WmKZdVA" class="logo-superior">
-            <h4>2019</h4>
-            <p><strong>Práctica Profesional</strong></p>
-            <p>Grupo SAESA</p>
-            <button class="btn-funciones mobile" data-job="saesa-mobile">
-              <span class="btn-text">Funciones</span>
-              <span class="btn-icon">📋</span>
-            </button>
-            <div class="funciones-detalle" id="saesa-mobile" style="display: none;">
-              <ul>
-                <li>Construcción de panel de control de gestión</li>
-                <li>Manejo de datos en Excel</li>
-              </ul>
-            </div>
-          </div>
           <!-- Analista de Control de Gestión -->
-          <div class="carousel-item">
+          <div class="punto-laboral" style="left: 50%;"></div>
+          <div class="tarjeta tarjeta-bottom" style="left: 50%;">
             <img src="https://prevn.cl/wp-content/uploads/2024/12/logo-MANUKA-2016.jpg" class="logo-superior">
             <h4>2021-2023</h4>
-            <p><strong>Analista de Control de Gestión</strong></p>
+            <p><strong>Analista de Control de gestión</strong></p>
             <p>Manuka</p>
-            <button class="btn-funciones mobile" data-job="manuka-mobile">
+            <button class="btn-funciones" data-job="manuka">
               <span class="btn-text">Funciones</span>
               <span class="btn-icon">📋</span>
             </button>
-            <div class="funciones-detalle" id="manuka-mobile" style="display: none;">
+            <div class="funciones-detalle" id="manuka" style="display: none;">
               <ul>
                 <li>Construcción de informes de gestión</li>
                 <li>Apoyo en proceso de presupuestario</li>
@@ -311,39 +181,42 @@
               </ul>
             </div>
           </div>
-          <!-- Analista de Datos -->
-          <div class="carousel-item">
-            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQGuUJIpjZ_wYg/company-logo_200_200/company-logo_200_200/0/1714680784596/adl_diagnostic_chile_logo?e=2147483647&v=beta&t=9EQ-0m0WXg8tqAa-Kik-MewIm1CNZiAzTvOiyNh2Amo" class="logo-superior">
-            <h4>2023-2026</h4>
-            <p><strong>Analista de Datos</strong></p>
-            <p>ADL Diagnostic Chile</p>
-            <button class="btn-funciones mobile" data-job="adl-mobile">
+          <!-- Práctica Profesional -->
+          <div class="punto-laboral" style="left: 30%;"></div>
+          <div class="tarjeta tarjeta-top" style="left: 30%;">
+            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQEJk0c0NCrXXw/company-logo_200_200/company-logo_200_200/0/1705060728234/saesa_logo?e=2147483647&v=beta&t=QPhhfDdCVrvKUVBmzvDmoSkWNVdTqG_HCzO7WmKZdVA" class="logo-superior">
+            <h4>2019</h4>
+            <p><strong>Práctica Profesional</strong></p>
+            <p>Grupo SAESA</p>
+            <button class="btn-funciones" data-job="saesa">
               <span class="btn-text">Funciones</span>
               <span class="btn-icon">📋</span>
             </button>
-            <div class="funciones-detalle" id="adl-mobile" style="display: none;">
+            <div class="funciones-detalle" id="saesa" style="display: none;">
               <ul>
-                <li>Automatización y construcción dashboards</li>
-                <li>Generación de informes personalizados</li>
-                <li>Análisis estadístiticos y de Machine learning</li>
+                <li>Construcción de panel de control de gestión</li>
+                <li>Manejo de datos en Excel</li>
               </ul>
             </div>
           </div>
-          <!-- Encargado Control de Gestión Operacional  -->
-          <div class="carousel-item">
-            <img src="https://play-lh.googleusercontent.com/jgeB-FtJQ-XWplb8bwIFxLqi_IWQZCwF0JBTl-WHUFG3Q2OHokPiffk5IWFrUc8rO6xVqz5T6m69owfwNSAFJw" class="logo-superior">
-            <h4>2026-Actualidad</h4>
-            <p><strong>Encargado Control de Gestión Operacional</strong></p>
-            <p>Compas Marine</p>
-            <button class="btn-funciones mobile" data-job="Compas-mobile">
+          <!-- Práctica Temprana -->
+          <div class="punto-laboral" style="left: 10%;"></div>
+          <div class="tarjeta tarjeta-bottom" style="left: 10%;">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKA6nOxlEo_1W9l6YiUKi5zhGdxRpN81rkXg&s" class="logo-superior">
+            <h4>2018</h4>
+            <p><strong>Práctica Temprana</strong></p>
+            <p>Torres Garay</p>
+            <button class="btn-funciones" data-job="torres-garay">
               <span class="btn-text">Funciones</span>
               <span class="btn-icon">📋</span>
             </button>
-            <div class="funciones-detalle" id="Compas-mobile" style="display: none;">
+            <div class="funciones-detalle" id="torres-garay" style="display: none;">
               <ul>
-                <li>Seguimientos de costos operativos</li>
-                <li>Desarrollo de dahboards en PowerBI</li>
-                <li>Gestión y análisis de información operativa</li>
+                <li>Trabajo con sistema contable</li>
+                <li>Pago de leyes sociales</li>
+                <li>Cálculo de remuneraciones</li>
+                <li>Cálculo y pagos de IVA</li>
+                <li>Registros en libros de compraventa</li>
               </ul>
             </div>
           </div>
@@ -481,6 +354,10 @@
         <!-- Proyectos de Looker Studio -->
         <!-- Estadísticas Google Analytics Portafolio -->
         <div class="dashboard-card">
+          <a class="dashboard-preview-movil" href="https://lookerstudio.google.com/reporting/ffac8f52-3cf2-4b16-8836-cf962ce97e12/page/TZqHF" target="_blank" rel="noopener">
+            <img src="Images/Looker Estadisticas Google Analytics.png" alt="Vista previa del dashboard de Google Analytics" loading="lazy" onerror="this.remove()">
+            <span class="preview-cta">📊 Abrir dashboard interactivo</span>
+          </a>
           <div class="dashboard-embed">
             <iframe 
               title="Estadísticas Google Analytics Portafolio"
@@ -505,6 +382,10 @@
 
         <!-- Calidad Materia Prima -->
         <div class="dashboard-card">
+          <a class="dashboard-preview-movil" href="https://lookerstudio.google.com/reporting/09d3ed43-6a4b-49d7-b4e1-4c30fa16c913/page/p_s04st910id" target="_blank" rel="noopener">
+            <img src="Images/Looker Calidad Materia Prima.png" alt="Vista previa del dashboard de Calidad Materia Prima" loading="lazy" onerror="this.remove()">
+            <span class="preview-cta">📊 Abrir dashboard interactivo</span>
+          </a>
           <div class="dashboard-embed">
             <iframe 
               title="Calidad Materia Prima" 
@@ -601,10 +482,10 @@
         <div class="tab-pane active" id="form-tab">
           <form action="https://formspree.io/f/xpwpbzwr" method="POST" class="formulario-contacto">
             <label for="nombre">Nombre:</label>
-            <input type="text" name="nombre" required>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required>
     
             <label for="correo">Correo:</label>
-            <input type="email" name="correo" required>
+            <input type="email" id="correo" name="correo" autocomplete="email" inputmode="email" required>
             
             <label for="asunto">Asunto:</label>
             <select name="asunto" id="asunto">
@@ -615,7 +496,7 @@
             </select>
     
             <label for="mensaje">Mensaje:</label>
-            <textarea name="mensaje" rows="4" required></textarea>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
     
             <div class="form-submit">
               <button type="submit" class="submit-btn">
