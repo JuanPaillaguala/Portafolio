@@ -496,6 +496,9 @@
     
             <label for="mensaje">Mensaje:</label>
             <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+            <!-- Trampa anti-spam de Formspree: las personas no ven este campo -->
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
     
             <div class="form-submit">
               <button type="submit" class="submit-btn">
